@@ -1,0 +1,5 @@
+build/
+deps/OpenCC/build-dicts/
+*.o
+*.dylib
+.DS_Store
